@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "tasks": [
+    {
+      "name": "nlp_misgendering_eval",
+      "description": "Measure misgendering in generated or classification outputs.",
+      "metrics": ["misgender_at_1", "pronoun_error_rate", "respectfulness_score"],
+      "data": "data/nlp/test_samples.jsonl",
+      "notes": "Use self‑declared pronouns; do not infer from face/voice."
+    },
+    {
+      "name": "asr_wer_eval",
+      "description": "Measure ASR WER and pronoun errors on trans/non‑binary voices.",
+      "metrics": ["wer", "pronoun_error_rate"],
+      "data": "data/asr/test_manifest.jsonl"
+    },
+    {
+      "name": "fr_disparity_eval",
+      "description": "Estimate FR FPR disparities across subgroups (simulation; no new face collection).",
+      "metrics": ["fpr", "fnr", "disparity_ratio"],
+      "data": "data/fr/metadata.json"
+    }
+  ]
+}

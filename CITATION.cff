@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Playbook for Trans Digital Safety & AI Risk Mitigation"
+authors:
+  - family-names: "Project Maintainers"
+    given-names: "Community"
+date-released: "2025-08-15"
+version: "0.1.0"
+doi: ""
+message: "If you use this playbook, please cite this repository."
+license: "CC-BY-4.0 (docs), MIT (code)"
